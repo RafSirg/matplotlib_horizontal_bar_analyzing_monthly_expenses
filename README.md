@@ -1,0 +1,1 @@
+# matplotlib_horizontal_bar_analyzing_monthly_expenses
